@@ -1,2 +1,6 @@
 .*
 !.gitignore
+# GitHub Pages: no Jekyll build, which would leave dot-folders out.
+!.nojekyll
+# Nuit app link test (iOS Universal Links, Android App Links).
+!.well-known/
