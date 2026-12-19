@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["BHPMY5X2S3.com.anaselmo.nuit.app"],
+        "appIDs": ["BHPMY5X2S3.com.anaselmo.nuit.app.staging"],
         "components": [
           { "/": "/s/*" },
           { "/": "/r/*" },
@@ -12,7 +12,7 @@
         ]
       },
       {
-        "appIDs": ["BHPMY5X2S3.com.anaselmo.nuit.app.staging"],
+        "appIDs": ["BHPMY5X2S3.com.anaselmo.nuit.app"],
         "components": [
           { "/": "/s/*" },
           { "/": "/r/*" },
